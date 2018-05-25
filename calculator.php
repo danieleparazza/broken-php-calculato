@@ -7,7 +7,6 @@ class MyCalculator {
     }
     public function add() {
         $result = $this->_fval + $this->_sval;
-        $result > 10 ? $result++ : $result;
         return $result;
     }
     public function subtract() {
